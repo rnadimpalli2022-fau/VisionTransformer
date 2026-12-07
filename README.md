@@ -10,7 +10,7 @@ that explain why the idea does not work in this setting. The negative result is 
 and the three side findings underneath it are, I think, worth more than the thing I set out
 to build.
 
-Everything lives in one file, `regvit_pipeline.py`. That is deliberate — it runs on a Slurm
+Everything lives in one file, `regvit_pipeline(9).py`. That is deliberate — it runs on a Slurm
 cluster where a package tree is a liability.
 
 ---
