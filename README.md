@@ -1,5 +1,8 @@
 # RegViT
 
+Paper Link - https://fau-my.sharepoint.com/:b:/g/personal/rnadimpalli2022_fau_edu/IQBdweXdBaftTKh2UcyEe6YOAYbKVbAKzCCIBdMSy7ka9JQ?e=vWa1k7
+Walkthrough Video Link - https://www.youtube.com/watch?v=PDyKcJjakZE
+
 Can a **frozen** Vision Transformer be made cheaper by giving each image only the compute it
 needs — its own input resolution, its own number of register tokens, its own numerical
 precision?
